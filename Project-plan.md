@@ -8,9 +8,9 @@
 
 Analysis of the Niphotrichum japonicum genome and transcriptome to understand heat stress responses in mosses, based on Zhou et al. 2023. The project involves genome assembly, annotation, and differential expression analysis to identify genes involved in heat tolerance mechanisms.
 
-https://lucid.app/lucidspark/a167fb8a-5fdc-4951-bfa3-f6ba8d148bf2/edit?beaconFlowId=E11778094244A833&invitationId=inv_aad7f143-fbf8-460b-8b0a-ae09fe404c8b&page=0_0#
+[Project plan diagram](https://lucid.app/lucidspark/a167fb8a-5fdc-4951-bfa3-f6ba8d148bf2/edit?beaconFlowId=E11778094244A833&invitationId=inv_aad7f143-fbf8-460b-8b0a-ae09fe404c8b&page=0_0#)
 
-![GA_project_plan.png](Project%20planing%201c69d08fed7280a58075c96c66112c75/GA_project_plan.png)
+![GA_project_plan.png](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/img/GA_project_plan.png)
 
 ## Goals
 
