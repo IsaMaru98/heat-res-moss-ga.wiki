@@ -91,14 +91,14 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
 
 ## Timeline & Checkpoints
 
-| **Week** | **Tasks** | **Time Estimate** | **Checkpoints**  |
-| --- | --- | --- | --- |
-| 1 | Project planning and data preprocessing | 4h | 03/4 |
-| 2 | Genome assembly and polishing | 20h | 07/04 - 10/04 |
-| 3 | Assembly quality assessment and annotation | 6h | 22/04 |
-| 4 | ➕ Scaffolding Assembly  | 1h | 2/05 |
-| 5 | RNA-seq analysis and differential expression | 20h | 09/5 |
-| 6 | Result interpretation and documentation | 8h | 22/5 |
+| Week | Time Estimate | Tasks | Tools | Checkpoints | Status |
+|------|---------------|--------|--------|-------------|---------|
+| 1 | 4h | Project planning and data preprocessing | GIT HUB WIKI/NOTION/FastQC | 03/4 | 🕛 |
+| 2 | 20h | Genome assembly and polishing | Flye (4 cores) | 07/04 - 10/04 | 🕛 |
+| 3 | 6h | Assembly quality assessment and annotation | Pilon (2cores) | 22/04 | |
+| 4 | 1h | ➕ Scaffolding Assembly | Yahs (4 cores) | 2/05 | |
+| 5 | 20h | RNA-seq analysis and differential expression | Trinity (4 cores) | 09/5 | |
+| 6 | 8h | Result interpretation and documentation | | 22/5 | |
 
 ## Long-running Jobs Strategy
 
