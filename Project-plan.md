@@ -90,10 +90,13 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
     - FeatureCounts: 12h 1 core to map 6 RNA samples and to count
 
 ## Timeline & Checkpoints
+✅ Complete 
+
+🕛 In progress
 
 | Week | Time Estimate | Tasks | Tools | Checkpoints | Status |
 |------|---------------|--------|--------|-------------|---------|
-| 1 | 4h | Project planning and data preprocessing | GIT HUB WIKI/NOTION/FastQC | 03/4 | 🕛 |
+| 1 | 4h | Project planning and data preprocessing | GIT HUB WIKI/NOTION/FastQC | 03/4 | ✅ |
 | 2 | 20h | Genome assembly and polishing | Flye (4 cores) | 07/04 - 10/04 | 🕛 |
 | 3 | 6h | Assembly quality assessment and annotation | Pilon (2cores) | 22/04 | |
 | 4 | 1h | ➕ Scaffolding Assembly | Yahs (4 cores) | 2/05 | |
