@@ -74,17 +74,10 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
     - Yahs: 1 h (4 cores)
 
 ### RNA analysis
-
-- ⏰ RNA assembly:
-    - Trinity: 5,5 h 4 cores
-- Assembly evaluation
-    - BUSCO
-- Annotation
-    - BRAKER2: 20 mins
 - RNA mapping:
     - STAR: 15 MIN 8 CORES
         
-        it detects splice-junctions between exons and fusion reads. 
+        "it detects splice-junctions between exons and fusion reads." 
         
 - ⏰Differential expression:
     - FeatureCounts: 12h 1 core to map 6 RNA samples and to count
@@ -100,7 +93,7 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
 | 2 | 20h | Genome assembly| Flye (4 cores) | 07/04 - 10/04 | 🕛 |
 | 3 | 6h | Assembly quality assessment and annotation | Pilon (2cores) | 22/04 | |
 | 4 | 1h | ➕ Scaffolding Assembly | Yahs (4 cores) | 2/05 | |
-| 5 | 20h | RNA-seq analysis and differential expression | Trinity (4 cores) | 09/5 | |
+| 5 | 20h | RNA mapping and Diferential expression | STAR (8cores)/FeatureCounts(1core)| 09/5 | |
 | 6 | 8h | Result interpretation and documentation | | 22/5 | |
 
 ## Long-running Jobs Strategy
