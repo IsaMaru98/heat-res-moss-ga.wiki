@@ -49,7 +49,6 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
     - ⏰Trimmomatic: trim and remove adapters from Illumina reads
 - ⏰Genome assembly: Flye or Canu
     - Flye: 5 hours 16 cores
-    - Canu: 17 hours 4 cores
 - Assembly polishing:
     - Pilon: 12h 2 cores
 - Quality assessment:
