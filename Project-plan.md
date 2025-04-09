@@ -90,7 +90,7 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
 |------|---------------|--------|--------|-------------|---------|
 | 1 | 4h | Project planning and data preprocessing | GIT HUB WIKI/NOTION/FastQC | 03/4 | ✅ |
 | 2 | 20h | Genome assembly| Flye (4 cores) | 07/04 - 10/04 | ✅ |
-| 3 | 6h | Assembly quality assessment and annotation | Pilon (2cores) | 22/04 | |
+| 3 | 6h | Assembly quality assessment/polishment and annotation | QUAST/BUSCO/Pilon (2cores)/BRAKER2 (16 cores) | 22/04 |🕛 |
 | 4 | 1h | ➕ Scaffolding Assembly | Yahs (4 cores) | 2/05 | |
 | 5 | 20h | RNA mapping and Diferential expression | STAR (8cores)/FeatureCounts(1core)| 09/5 | |
 | 6 | 8h | Result interpretation and documentation | | 22/5 | |
@@ -101,8 +101,6 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
     - Flye assembly: Submit as batch job (~5h, 16 cores)
     - Pilon polishing: Batch job (~12h, 2 cores)
     - BRAKER2 annotation: Batch job (~3h, 16 cores)
-        - RNA
-            - Assembly batch 5.5 hours 4 cores
     - Write batch scripts during the waiting times and run long process overnight
 
 ## Data Management Plan
@@ -112,16 +110,15 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
 - Raw data: Create symbolic links to project directory
 - Working directory organization:
     - DNA_analysis/
-        - 01_DNA_preprocessing/
-        - 02_DNA_assembly/
-        - 03_DNA_annotation/
+        -01_DNA_assembly/
+        - 02_DNA_preprocessing/
+        - 03_DNA_evaluation/
     - RNA_analysis/
-        - 01_RNA_assembly/
-        - 02_RNA_annotation/
+        - 01_RNA_mapping/
 
 ### Space Management
-
-- Monitor storage usage with 'uquota'
-- Store large files (BAM, assembly) in project directory
 - Compress intermediate files when possible
 - Clean up unnecessary files regularly
+
+### References
+Zhou, X., Peng, T., Zeng, Y., Cai, Y., Zuo, Q., Zhang, L., Dong, S., & Liu, Y. (2023). Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science, 14, 1271357. https://doi.org/10.3389/fpls.2023.1271357
