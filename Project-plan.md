@@ -90,8 +90,8 @@ Analysis of the Niphotrichum japonicum genome and transcriptome to understand he
 |------|---------------|--------|--------|-------------|---------|
 | 1 | 4h | Project planning and data preprocessing | GIT HUB WIKI/NOTION/FastQC | 03/4 | ✅ |
 | 2 | 20h | Genome assembly| Flye (4 cores) | 07/04 - 10/04 | ✅ |
-| 3 | 6h | Assembly quality assessment/polishment and annotation | QUAST/BUSCO/Pilon (2cores)/BRAKER2 (16 cores) | 22/04 |🕛 |
-| 4 |Annotation | /BRAKER2 (16 cores)|25/04
+| 3 | 15h | Assembly quality assessment/polishment| QUAST/BUSCO/Merqury Pilon (2cores)| 22/04 |🕛 |
+| 4 |3h|Annotation | /BRAKER2 (16 cores)|25/04
 | 5 | 1h | ➕ Scaffolding Assembly | Yahs (4 cores) | 2/05 | |
 | 6 | 20h | RNA mapping and Diferential expression | STAR (8cores)/FeatureCounts(1core)| 09/5 | |
 | 7 | 8h | Result interpretation and documentation | | 22/5 | |
