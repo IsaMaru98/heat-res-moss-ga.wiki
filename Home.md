@@ -1,4 +1,4 @@
-Welcome to my project for Genome Analysis wiki!
+**Welcome to my project for Genome Analysis wiki!**
 
 This project is based on _Zhou et al. 2023_ research on heat resistant moss _Niphotrichum japonicum_
 
