@@ -15,6 +15,6 @@ See that little moss? it's a real bad-ass and we are going to see why
 * [Methods](https://github.com/IsaMaru98/heat-res-moss-ga/wiki/Methods)
 * [Pipeline with commands](https://github.com/IsaMaru98/heat-res-moss-ga/wiki/Pipeline)
 * [Results interpretation](https://github.com/IsaMaru98/heat-res-moss-ga/wiki/Results-Interpretation)
-* [Q&A](https://github.com/IsaMaru98/heat-res-moss-ga/wiki/Project-questions)
+* [Higher grade questions](https://github.com/IsaMaru98/heat-res-moss-ga/wiki/Project-questions)
 * [Readme](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/README.md)
 
