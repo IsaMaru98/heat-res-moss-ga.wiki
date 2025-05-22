@@ -139,6 +139,50 @@ Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/res
 
 Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/merqury)
 # Annotation 
+
+By running Braker2 for the scaffolded masked genome several files where obtained, among them: 
+* braker.gtf : contains predicted gene models and was used for FeatureCount 
+```
+ [isamaru@rackham3 braker]$ head braker.gtf 
+scaffold_1	AUGUSTUS	stop_codon	10452516	10452518	.	-	0transcript_id "file_1_file_1_jg2226.t1"; gene_id "file_1_file_1_jg2226";
+scaffold_1	AUGUSTUS	CDS	10452516	10453091	0.68	-	0	transcript_id "file_1_file_1_jg2226.t1"; gene_id "file_1_file_1_jg2226";
+scaffold_1	AUGUSTUS	exon	10452516	10453091	.	-	.	transcript_id "file_1_file_1_jg2226.t1"; gene_id "file_1_file_1_jg2226";
+scaffold_1	AUGUSTUS	intron	10453092	10453785	.	-	.	transcript_id "file_1_file_1_jg2226.t1"; gene_id "file_1_file_1_jg2226";
+
+```
+* braker.gff3: same infomation as braker.gtf but in .gff3 format 
+```
+
+[isamaru@rackham3 braker]$ head braker.gff3
+scaffold_1	AUGUSTUS	mRNA	10452516	10454262	.	-	.	ID=file_1_file_1_jg2226.t1;Parent=file_1_file_1_jg2226;
+scaffold_1	AUGUSTUS	stop_codon	10452516	10452518	.	-	0ID=file_1_file_1_jg2226.t1.stop1;Parent=file_1_file_1_jg2226.t1;
+scaffold_1	AUGUSTUS	CDS	10452516	10453091	0.68	-	0	ID=file_1_file_1_jg2226.t1.CDS1;Parent=file_1_file_1_jg2226.t1;
+
+
+```
+* proteins.fa: predicted proteins in fasta format 
+
+```
+
+[isamaru@rackham3 braker]$ head proteins.fa 
+>402070__402070
+MSSQDLIDLAQAASGDCSIAAALGNISVGEARDSVAGTKAPGKKCGISTPPPAFADSRAG
+QVIISKEQQQVAPMSASLKPTHVWSAVSRWLRWQGGDDNVAETSVVLDVEQEYQRAIRTD
+SYVEFAERVAVARLNRETGTSAQGSVSPMPRSFERLAATLLEPEEDKILALLTTNKELGK
+IPEIHQLVSEYLEESRKSSALWASLLKSIQSSRDRCQEIGGILKSQTSDQEILRELCSID
+EGENLFSVAVVQQFQPLHDHCLGMQKKLDKIRKKVGKKLRLTRACLKVSTVILSIGCFIV
+LLVTTLALFLAVAALVVGCKVFTFPIGYVVRRLNLRKRKKLNALERQWRQVEAVSQGTFV
+VVQDLDTTRRLVMRLGSEIDFTNKAVAFSIRYREDRSMLSQSLERLRRNQMILSQLLDDL
+EVNIYLSFMSINNTRREVCRQ*
+
+
+```
+
+![image](https://github.com/user-attachments/assets/3479d257-0606-4722-b2d8-c7a769a95f54)
+
+
+
+
 # RNA Mapping 
 # Differential Gene expression
 ### In the paper: 
