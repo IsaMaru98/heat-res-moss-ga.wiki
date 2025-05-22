@@ -1,6 +1,21 @@
 # Assembly Quality
 ## FastQC
 
+### Before trimming 
+
+![image](https://github.com/user-attachments/assets/a17cc592-a704-4880-b80a-842ae6b1edb4)
+
+
+![image](https://github.com/user-attachments/assets/e503a5ae-e82f-4b04-baa7-abc2506f9d03)
+
+### After trimming 
+
+![image](https://github.com/user-attachments/assets/c4acfdd6-9789-4032-8207-9d3bbab3fa87)
+
+![image](https://github.com/user-attachments/assets/d583222f-2b86-41ec-befb-af04897c7d81)
+
+Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/fastqc)
+
 ## Quast
 |  | Assembly | Polished | Scaffold | Original Paper |
 | --- | --- | --- | --- | --- |
@@ -34,7 +49,7 @@
 
 
 </details> 
-
+Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/quast)
 ## Busco
 
 Done in the polished assembly, using the embryophyta datbase odb10
@@ -49,7 +64,7 @@ Done in the polished assembly, using the embryophyta datbase odb10
         7       Fragmented BUSCOs (F)                      
         1455    Missing BUSCOs (M)                         
         1614    Total BUSCO groups searched
-
+Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/busco)
 ## Merqury
 ### K-mer completeness 
 
@@ -122,6 +137,7 @@ Done in the polished assembly, using the embryophyta datbase odb10
 
 </details> 
 
+Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/merqury)
 # Annotation 
 # RNA Mapping 
 # Differential Gene expression
