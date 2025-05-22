@@ -184,6 +184,17 @@ EVNIYLSFMSINNTRREVCRQ*
 
 
 # RNA Mapping 
+
+The RNA reads were mapped to the **scaffold-ed masked** genome, and indexed bam file where obtained
+```
+[isamaru@rackham3 hisat2]$ ls 
+control_1.sorted.bam	  control_2.sorted.bam.bai  heat_treated_1.sorted.bam	   heat_treated_2.sorted.bam.bai
+control_1.sorted.bam.bai  control_3.sorted.bam	    heat_treated_1.sorted.bam.bai  heat_treated_3.sorted.bam
+control_2.sorted.bam	  control_3.sorted.bam.bai  heat_treated_2.sorted.bam	   heat_treated_3.sorted.bam.bai
+
+
+```
+
 # Differential Gene expression
 ### In the paper: 
 ## Gene Expression Patterns
