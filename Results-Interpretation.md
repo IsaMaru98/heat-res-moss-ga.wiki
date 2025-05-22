@@ -196,8 +196,38 @@ control_2.sorted.bam	  control_3.sorted.bam.bai  heat_treated_2.sorted.bam	   he
 ```
 
 # Differential Gene expression
-### In the paper: 
-## Gene Expression Patterns
+## My results 
+* I performed a FeatureCount, this gives an output file called 'counts.txt'
+* With AI assistance I created an [R code]() that takes 'counts.txt' as input and performs functional annotation with DESeq2
+
+Here are the results: 
+
+**Volcano plot**
+
+[Volcano_plot_labeled.pdf](https://github.com/user-attachments/files/20400192/Volcano_plot_labeled.pdf)
+
+![image](https://github.com/user-attachments/assets/54213b6e-1247-4de7-8a78-e4411b5bbbba)
+
+This plot presents the 30 most statistically significant deferentially expressed genes. 
+
+**PCA plot**
+
+[PCA_plot.pdf](https://github.com/user-attachments/files/20400345/PCA_plot.pdf)
+
+
+![image](https://github.com/user-attachments/assets/75f8f660-a5f1-4a58-87ec-e0e18c93ee94)
+
+**Deferentially expressed genes table**
+
+[deseq2_results.csv]()
+
+
+
+
+
+
+## In the paper: 
+### Gene Expression Patterns
 
 37.44% of total genes showed differential expression under heat stress:
 
