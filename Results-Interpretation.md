@@ -71,14 +71,15 @@ Done in the polished assembly, using the embryophyta datbase odb10
 <details>
 <summary>Assembly</summary>
 
-![image](https://github.com/user-attachments/assets/eeee8b84-db2a-4cf2-b77f-cbd76223c816)
+![unpolished_eval assembly spectra-cn st](https://github.com/user-attachments/assets/cc508c60-7790-4840-a266-d096a8a376e8)
+
 
 </details> 
 
 <details>
 <summary>Polished</summary>
 
-![image](https://github.com/user-attachments/assets/35f8f633-99e5-48da-8e06-615563ef6bf8)
+![polished_eval polished_assembly spectra-cn st](https://github.com/user-attachments/assets/7e9f9bd1-24de-4b7f-8410-84b5a7515a39)
 
 
 
@@ -88,7 +89,8 @@ Done in the polished assembly, using the embryophyta datbase odb10
 
 <summary>Scaffold</summary>
 
-![image](https://github.com/user-attachments/assets/c4052e48-842d-4635-9218-1c96758e8f9d)
+![scaffold_eval scaffolds_scaffolds_final spectra-cn st](https://github.com/user-attachments/assets/c4d5af3e-a156-41d7-9c15-c07aed9e1408)
+
 
 </details> 
 
@@ -96,15 +98,16 @@ Done in the polished assembly, using the embryophyta datbase odb10
 <details>
 <summary>Assembly</summary>
 
-![image](https://github.com/user-attachments/assets/e7210a36-6770-47b3-b857-4f3e776e6faa)
+
+![unpolished_eval spectra-asm st](https://github.com/user-attachments/assets/bc514f5f-c789-44f9-a4e6-2678573b9853)
+
 
 </details> 
 
 <details>
 <summary>Polished</summary>
 
-![polished_eval polished_assembly spectra-cn st](https://github.com/user-attachments/assets/62521ba6-f0b8-480c-9cf2-147c34184f18)
-
+![polished_eval spectra-asm st](https://github.com/user-attachments/assets/ed94ef50-92ed-4e6e-bf87-566fb7c74cb8)
 
 </details> 
 
@@ -112,7 +115,9 @@ Done in the polished assembly, using the embryophyta datbase odb10
 
 <summary>Scaffold</summary>
 
-![image](https://github.com/user-attachments/assets/d3e81cb8-0d02-4657-b104-fd70b2481fcc)
+
+![scaffold_eval spectra-asm st](https://github.com/user-attachments/assets/7619b27d-a1bf-4415-8290-39e6aaf659c4)
+
 
 
 </details> 
