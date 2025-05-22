@@ -138,6 +138,11 @@ Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/res
 </details> 
 
 Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/merqury)
+
+# Scaffold 
+
+![image](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/results/scaffold/image_2025-05-22_225622223.png)
+
 # Annotation 
 
 By running Braker2 for the scaffolded masked genome several files where obtained, among them: 
