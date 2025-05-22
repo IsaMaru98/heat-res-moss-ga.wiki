@@ -198,7 +198,7 @@ control_2.sorted.bam	  control_3.sorted.bam.bai  heat_treated_2.sorted.bam	   he
 # Differential Gene expression
 ## My results 
 * I performed a FeatureCount, this gives an output file called 'counts.txt'
-* With AI assistance I created an [R code]() that takes 'counts.txt' as input and performs functional annotation with DESeq2
+* With AI assistance I created an [R code](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/code/diff_exp_analysis.R) that takes 'counts.txt' as input and performs functional annotation with DESeq2
 
 Here are the results: 
 
@@ -219,7 +219,7 @@ This plot presents the 30 most statistically significant deferentially expressed
 
 **Deferentially expressed genes table**
 
-[deseq2_results.csv]()
+[deseq2_results.csv](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/results/DGE/deseq2_results.csv)
 
 
 
