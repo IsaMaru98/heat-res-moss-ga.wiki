@@ -364,4 +364,7 @@ singularity exec "${TOOLS_SIF}" MerquryFK "/home/isamaru/genome-analysis/DNA_ana
 
 # Workflow 
 
+![worlflow](https://github.com/user-attachments/assets/dbb643b9-7ebb-4fca-a48d-200f78beef38)
+
+
 https://lucid.app/lucidspark/ef1241ec-ef92-4809-b7fb-f7ddc083b7bf/edit?beaconFlowId=60D073C19D184023&invitationId=inv_4350a28b-7448-4513-806d-59d2991f102c&page=0_0#
