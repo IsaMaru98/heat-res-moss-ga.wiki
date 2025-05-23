@@ -16,6 +16,11 @@
 
 Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/fastqc)
 
+The trimming process was carried on to familiar with Trimmomatic, not with the intention of improving the reads quality for assembly, because it was already good and the adapters had already been removed. 
+
+![image](https://github.com/user-attachments/assets/e1d403c4-d936-47f6-9d2f-cd86273a4350)
+
+
 ## Quast
 |  | Assembly | Polished | Scaffold | Original Paper |
 | --- | --- | --- | --- | --- |
@@ -26,10 +31,15 @@ Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/res
 | N50 of contig (bp) | 2069000 | 2073012 |  | 6604031 |
 | GC ratio (%) | 42.09 | 41.93 | 41.93 | 41.36 |
 
+With the Quast evaluation, we were able to obtain some essential metrics of quality, and compare them to the original paper. 
+The genome size increases slightly with the Polishment and Scaffolding compared to the initial assembly. The GC % is conserved around 42% for all assemblies. The N50 values compared to the total length indicate a good contiguity of the genomes. 
+
+The Quast plots show the **Cumulative Length** of the assembly, with the ordered contigs in the X-axis and the cumulative length in the Y-axis. A steep curve in the beginning is a good indication of the continuity of the contigs. This is the case for all of the assemblies, specially for the Scaffold one
+
 <details>
 <summary>Assembly</summary>
 
-![image](https://github.com/user-attachments/assets/e7210a36-6770-47b3-b857-4f3e776e6faa)
+![image](C)
 
 </details> 
 
@@ -52,7 +62,7 @@ Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/res
 Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/quast)
 ## Busco
 
-Done in the polished assembly, using the embryophyta datbase odb10
+Done in the **polished assembly**, using the embryophyta datbase odb10
 
         ***** Results: *****
 
@@ -65,7 +75,19 @@ Done in the polished assembly, using the embryophyta datbase odb10
         1455    Missing BUSCOs (M)                         
         1614    Total BUSCO groups searched
 Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/results/evaluation/busco)
+
+The BUSCO search shows a completeness of only **9.4%**, this is a very low result that could be improved by adjusting some parameters in the assembly, is also important to consider that we only assembled one chromosome hence the low completeness. 
+
 ## Merqury
+
+To understand the Merqury results, is important to clarify what is a k-mer in this context: A k-mer is just a short DNA sequence of length k. 
+
+If a k-mer is found in reads but not in the assembly → Maybe the assembly missed something.
+
+If a k-mer is found once in the assembly → Good! Likely a unique region.
+
+If it appears many times in the assembly → Could be a repeat or an error.
+
 ### K-mer completeness 
 
 | Assembly | Region | Found | Total | % Covered |
@@ -82,7 +104,22 @@ Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/res
 | polished_assembly | 24854 | 17002337 | 0.0098 | 40.1 |
 | scaffolds_scaffold | 24854 | 17002295 | 0.0098 | 40.1 |
 
+With Merqury, we are able to evaluate the base completeness. Which in simple words means to verify if the nucleotides we expect from the readings are present in the assemblies. 
+We obtained low % Error and high QV values, which indicates a good base accuracy. 
+
+* QV = -10 Log10(error rate) -> according to this formula a low error rate (proportion of incorrect nucleotides) will be a high QV value
+   * QV = 40 can be interpreted as a 99.99% of accuracy, this is an error rate of 1 / 1000 
+It is important to note that the **QV increased** with the **polished** assembly. 
+
 ### Spectra Copy Number plots 
+
+X-axis: k-mer multiplicity in the reads — how many times a k-mer appears in the sequencing reads.
+
+Y-axis: Number of k-mers  with that multiplicity.
+
+The black lines represent the k-mers only in the reads, this accumulation near the origin indicate sequencing errors.  
+The read lines indicate that the k-mer appears only once in the assembly.
+
 <details>
 <summary>Assembly</summary>
 
