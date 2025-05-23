@@ -230,6 +230,11 @@ control_2.sorted.bam	  control_3.sorted.bam.bai  heat_treated_2.sorted.bam	   he
 * With AI assistance I created an [R code](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/code/diff_exp_analysis.R) that takes 'counts.txt' as input and performs functional annotation with DESeq2
 
 I made a mistake when running the EggNOG, I used the wrong input protein file, so the following results are not biologically relevant, although I will re-run and provide a biological interpretation for the final presentation. 
+
+![bob-ross](https://github.com/user-attachments/assets/2b0d025f-680b-4df4-966b-6dc6d9968cfb)
+
+
+
 Here are the results: 
 
 **Volcano plot**
