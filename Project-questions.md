@@ -16,7 +16,7 @@ Structure (per entry):
     - Information about the run and cluster
 - The sequence
 - A separator (+)
-- Quality scores (Phread+33) reported with ACSII code , the conversion can be found [[here](https://help.basespace.illumina.com/files-used-by-basespace/quality-scores)](https://help.basespace.illumina.com/files-used-by-basespace/quality-scores)
+- Quality scores (Phread+33) reported with ACSII code , the conversion can be found [here](https://help.basespace.illumina.com/files-used-by-basespace/quality-scores)
 
 2.​ What is read preprocessing?
 
