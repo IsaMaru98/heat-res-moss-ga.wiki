@@ -157,7 +157,12 @@ genome?
 counts per gene)? Are most genes expressed? How many counts would
 indicate that a gene is expressed?
 
+![image](https://github.com/user-attachments/assets/d48dd456-64c2-4d78-8300-cd43a5352b9e)
+
+
 ## Expression analyses
+I could not perform the expression analysis, because I inputted the wrong file in the EggNOG sections, I'm re-running the process and the analysis will be discussed during the presentation
+
 31.​If your expression results differ from those in the published article, why could
 it be?
 32.​How do the different samples and replicates cluster together?
