@@ -178,8 +178,11 @@ Full results: [here](https://github.com/IsaMaru98/heat-res-moss-ga/tree/main/res
 
 # Scaffold 
 
+The visualization of the scaffold was performed with this online tool: [Juicebox](https://aidenlab.org/juicebox/)
+
 ![image](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/results/scaffold/image_2025-05-22_225622223.png)
 
+In the image we can see a perfect diagonal, this indicates that there are not miss-assemblies in the scaffold. The hotspots in the diagonal can indicate repetitive sequence such as centromers
 # Annotation 
 
 By running Braker2 for the scaffolded masked genome several files where obtained, among them: 
@@ -202,23 +205,7 @@ scaffold_1	AUGUSTUS	CDS	10452516	10453091	0.68	-	0	ID=file_1_file_1_jg2226.t1.CD
 
 
 ```
-* proteins.fa: predicted proteins in fasta format 
 
-```
-
-[isamaru@rackham3 braker]$ head proteins.fa 
->402070__402070
-MSSQDLIDLAQAASGDCSIAAALGNISVGEARDSVAGTKAPGKKCGISTPPPAFADSRAG
-QVIISKEQQQVAPMSASLKPTHVWSAVSRWLRWQGGDDNVAETSVVLDVEQEYQRAIRTD
-SYVEFAERVAVARLNRETGTSAQGSVSPMPRSFERLAATLLEPEEDKILALLTTNKELGK
-IPEIHQLVSEYLEESRKSSALWASLLKSIQSSRDRCQEIGGILKSQTSDQEILRELCSID
-EGENLFSVAVVQQFQPLHDHCLGMQKKLDKIRKKVGKKLRLTRACLKVSTVILSIGCFIV
-LLVTTLALFLAVAALVVGCKVFTFPIGYVVRRLNLRKRKKLNALERQWRQVEAVSQGTFV
-VVQDLDTTRRLVMRLGSEIDFTNKAVAFSIRYREDRSMLSQSLERLRRNQMILSQLLDDL
-EVNIYLSFMSINNTRREVCRQ*
-
-
-```
 
 ![image](https://github.com/user-attachments/assets/3479d257-0606-4722-b2d8-c7a769a95f54)
 
@@ -242,6 +229,7 @@ control_2.sorted.bam	  control_3.sorted.bam.bai  heat_treated_2.sorted.bam	   he
 * I performed a FeatureCount, this gives an output file called 'counts.txt'
 * With AI assistance I created an [R code](https://github.com/IsaMaru98/heat-res-moss-ga/blob/main/code/diff_exp_analysis.R) that takes 'counts.txt' as input and performs functional annotation with DESeq2
 
+I made a mistake when running the EggNOG, I used the wrong input protein file, so the following results are not biologically relevant, although I will re-run and provide a biological interpretation for the final presentation. 
 Here are the results: 
 
 **Volcano plot**
@@ -265,7 +253,9 @@ This plot presents the 30 most statistically significant deferentially expressed
 
 
 
-
+|Highly downregulated     |   Downregulated  |    Low fold change    |      Upregulated |  Highly upregulated  |    Not significant |
+|-------------------------|--------------------|------------------|--------------------|------------------------|-----------------|
+|                 113       |           216     |             181        |          163      |            117        |         1461|
 
 
 ## In the paper: 
